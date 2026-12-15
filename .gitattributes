@@ -146,3 +146,4 @@
 
 # Site images are plain git files: AWS Amplify does not download Git LFS files.
 public/products/** -filter -diff -merge -text
+public/favicon.png -filter -diff -merge -text
